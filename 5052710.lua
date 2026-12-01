@@ -1,0 +1,19 @@
+
+-- 5052710 - lucky me
+-- Generated 2026-12-01 13:26:38 UTC
+-- # Depots (Total/DLC/Shared): 5/0/0
+
+-- Main AppID
+addappid(5052710)
+
+-- Main Depots
+addappid(5052711, 1, "8adb91bc47b091ab0ff94e8ced3ee6d37a4bcf6e3f7a7685ddbdcda7dfa6bebf")
+setManifestid(5052711, "7604419804926655815", 294926363)
+addappid(5052712, 1, "1264f3b3eeee6989bbf1f314777b9bc42497a8b8d384f655e3241ddeaf0b07f9")
+setManifestid(5052712, "850269502317673802", 2403790851)
+addappid(5052713, 1, "7bf38f350ad88f4687c73a9fd45883206357e1ffa89f8f805986da305eeb825f")
+setManifestid(5052713, "5245713673159618105", 7992612)
+addappid(5052714, 1, "0c13c76de60042a0675ba6dd391ad97f8b8071f7a175b897e922a977746d0d87")
+setManifestid(5052714, "5387610172364906858", 37875281029)
+
+-- Missing Depots (We don't have the keys yet lol): 5052715
