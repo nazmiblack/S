@@ -3,13 +3,13 @@
 --Gamename Stellaris
 addappid(281990, 1, "9f3e7feb17a97b529e54c128210775b97eddc78321652f0a7dd42b1774fd18bf") --Mainappid Stellaris
 addappid(281991, 1, "f7e7dc0ebbd8af57b97ebdf6a1c60cab11601c659735dec52b75c2041c253bbd") --Main Windows Depot Stellaris
-setManifestid(281991, "7568313918290590295", 14561516544)
+setManifestid(281991, "7346868841298249361", 15303145312)
 addappid(281992, 1, "e4875742b695f223ab3bfa079d2b2e33c6785bb1e31b88e82964f1391b63066a") --Main Windows Depot Stellaris
-setManifestid(281992, "6386617484935918367", 180437152)
+setManifestid(281992, "5154428503492682566", 181146160)
 addappid(281993, 1, "d91e08fd5eb94b1d5dfe65bc3ff860a28d2142856c6df540c8fcb04e5f358b57") --Main Macos Depot Stellaris
-setManifestid(281993, "5318032037305078890", 390132848)
+setManifestid(281993, "655683458016329926", 382941840)
 addappid(281994, 1, "40a3fc66b54ac44ad3bc479bddd05655e7a3a444003e9d8792fa8309f7184093") --Main Linux Depot Stellaris
-setManifestid(281994, "1994331557761953329", 210176992)
+setManifestid(281994, "4738634513864673866", 201241520)
 --Dlcname Stellaris: Symbols of Domination
 addappid(447680, 1, "01d10eee648eebfb7b14598ac27e9f2fe08c69218951c65666b6403f76ec4b68") --Dlcname Stellaris: Symbols of Domination
 setManifestid(447680, "3796462871416536945", 77872)
@@ -63,37 +63,37 @@ addappid(716670, 1, "74fe5949da9d7b5c70c4ea0bf21533a2a5aebdff4e23ce7b04316e84812
 setManifestid(716670, "2874777228579213431", 38416464)
 --Dlcname Stellaris: Humanoids Species Pack
 addappid(756010, 1, "0eb62d6b508d6fb887a04ccd1eeabdd1b709a5c15145dbda6b05d1e49f2478ee") --Dlcname Stellaris: Humanoids Species Pack
-setManifestid(756010, "7057785433501895820", 86874064)
+setManifestid(756010, "3890735863625954154", 85183424)
 --Dlcname Stellaris: Distant Stars Story Pack
 addappid(844810, 1, "28da49ec9b8c4bdf7d08dc939ee1c30056ee40c3a8ae5f8b9217775a1abc3397") --Dlcname Stellaris: Distant Stars Story Pack
 setManifestid(844810, "265938213461916546", 20828912)
 --Dlcname Stellaris: MegaCorp
 addappid(944290, 1, "3cee1514401df4f5b97ba233e1d180334891bea3c4fd11555fa4ff1c6904460d") --Dlcname Stellaris: MegaCorp
-setManifestid(944290, "5027959061154273567", 92795600)
+setManifestid(944290, "5222887027375310786", 90539008)
 --Dlcname Stellaris: Ancient Relics Story Pack
 addappid(1045980, 1, "0a54b9d6d342067cc9e9aa7ef5718eaa6ceb2eb4f15fc45bad8d2ed87e3a784b") --Dlcname Stellaris: Ancient Relics Story Pack
 setManifestid(1045980, "6196140321844137812", 33179920)
 --Dlcname Stellaris: Lithoids Species Pack
 addappid(1140000, 1, "96e7ed9014e0bdad5829b21abf4dd870a6fdb1c6e43fd5827f01ce874753edba") --Dlcname Stellaris: Lithoids Species Pack
-setManifestid(1140000, "1707277670014098752", 25740864)
+setManifestid(1140000, "4439512390676489865", 24621520)
 --Dlcname Stellaris: Federations
 addappid(1140001, 1, "cce69ab58969ddf670853f847134f99af9153e1ac4733cc6499e3394e55723d8") --Dlcname Stellaris: Federations
 setManifestid(1140001, "6552287492865536968", 14199280)
 --Dlcname Stellaris: Necroids Species Pack
 addappid(1341520, 1, "c39c85b4fbf86b0342c8b8eaa970add1e471c9590de93bcf8b87f86aeb85cc00") --Dlcname Stellaris: Necroids Species Pack
-setManifestid(1341520, "3322127761481394644", 24979312)
+setManifestid(1341520, "4192641839961579584", 24037696)
 --Dlcname Stellaris: Nemesis
 addappid(1522090, 1, "72c347cf4b8dc0353239cba39e00e4dd1db8cf4185b5cee840a3ea94c25c6faf") --Dlcname Stellaris: Nemesis
 setManifestid(1522090, "1464825983963181123", 39142144)
 --Dlcname Stellaris: Aquatics Species Pack
 addappid(1749080, 1, "f722c721590152236fbf40c17aae16a1cadd7fa322f71923f7661ca1369f3eb7") --Dlcname Stellaris: Aquatics Species Pack
-setManifestid(1749080, "2352410094773288579", 30168112)
+setManifestid(1749080, "6183249967729970080", 29267584)
 --Dlcname Stellaris: Overlord
 addappid(1889490, 1, "b802bed9a094ed9150c06fa62024c77c973058320c8467a49630d286da40e47e") --Dlcname Stellaris: Overlord
 setManifestid(1889490, "1949988533210430480", 102807936)
 --Dlcname Stellaris: Toxoids Species Pack
 addappid(2115770, 1, "fedc5957c4d134dae2911d531a3dceab797095bdd7befc025509e54996016863") --Dlcname Stellaris: Toxoids Species Pack
-setManifestid(2115770, "1045801664911037736", 21976512)
+setManifestid(2115770, "5122427575866011480", 21508688)
 --Dlcname Stellaris: First Contact Story Pack
 addappid(2277860, 1, "ddfa43475c92d94ef82e6487618d43d641185f66bf5e387ed689f99f7acf1ab8") --Dlcname Stellaris: First Contact Story Pack
 setManifestid(2277860, "4930317276946265521", 93040)
@@ -105,7 +105,7 @@ addappid(2534090, 1, "fa241287f452f70a1c00b82a578571438300be428b19d75f6f51f4b999
 setManifestid(2534090, "3656631936342514829", 47667824)
 --Dlcname Stellaris: The Machine Age
 addappid(2840100, 1, "16e0b43a13dfd7e098808c8e7f73d40dd4a61f8bedca7ff3a8d713ea4129078e") --Dlcname Stellaris: The Machine Age
-setManifestid(2840100, "5013502338098449837", 103314592)
+setManifestid(2840100, "8979615555578102134", 117612368)
 --Dlcname Stellaris: Cosmic Storms
 addappid(2863060, 1, "439660ae0dd2b18c4ec7c6f2a6a2d824daa1a5125ddce5b5ce0f1ca14c2840b9") --Dlcname Stellaris: Cosmic Storms
 setManifestid(2863060, "8797712741214948916", 89552)
@@ -117,13 +117,13 @@ addappid(2863180, 1, "22a665adae8ef88c495df237d54e8eb3035a0e711d68e7d12da74d242a
 setManifestid(2863180, "9052823765448867156", 78656)
 --Dlcname Stellaris: Infernals Species Pack
 addappid(3283220, 1, "87c315bfaa9f935d91135e325b796ddcc14a9d8179a965a7bfac33cd4e489336") --Dlcname Stellaris: Infernals Species Pack
-setManifestid(3283220, "4373441752470778623", 39485424)
+setManifestid(3283220, "8041524973031863599", 33846480)
 --Dlcname Stellaris: BioGenesis
 addappid(3417840, 1, "c017d1c54035b510479749be4c962ef16af0faffb11a8b9f3e243b9986814f6a") --Dlcname Stellaris: BioGenesis
-setManifestid(3417840, "8331750570302919154", 90969856)
+setManifestid(3417840, "7081683298429638352", 91357600)
 --Dlcname Stellaris: Shadows of the Shroud
 addappid(3417850, 1, "74081827e0c06682d458ae444bdbec331220a48ca8b1ca57c68d35da9304ffb0") --Dlcname Stellaris: Shadows of the Shroud
-setManifestid(3417850, "8092327340853379843", 75550144)
+setManifestid(3417850, "3101765429910774633", 74258000)
 --Dlcname Stellaris: Stargazer Species Portrait
 addappid(3417860, 1, "ea43c617350d094f3e4e1bc8f237e397f15d90468eda42799a1563fdca3824c1") --Dlcname Stellaris: Stargazer Species Portrait
 setManifestid(3417860, "3240748767659651608", 52080)
@@ -132,7 +132,7 @@ addappid(4241410, 1, "53657c2cf107c24debd9b546fdd8da26650af6fe577171a7da4b352822
 setManifestid(4241410, "8704462531518179024", 85952)
 --Dlcname Stellaris: Nomads
 addappid(4241420, 1, "b1316e4a62fec8210e7bb8a0848e599d99bda4e4f5eb50733958d53280b41d7f") --Dlcname Stellaris: Nomads
-setManifestid(4241420, "4308526494459266879", 110816224)
+setManifestid(4241420, "5251410910842664956", 110808240)
 --Share Depots
 addappid(228983, 1, "77c8e812cd79e67e2d376721253ebb07e06b3646f05671c6c9517b27be14734b") --Share Windows Depot Steamworks Common Redistributables
 setManifestid(228983, "8124929965194586177", 19214528)
@@ -158,6 +158,7 @@ addappid(2729490) --Dlcname Stellaris: Expansion Subscription
 addappid(2863190) --Dlcname Stellaris: Season 08 - Expansion Pass
 addappid(3417870) --Dlcname Stellaris: Season 09 - Expansion Pass
 addappid(4241400) --Dlcname Stellaris: Season 10
-addappid(4241440) --Dlcname Stellaris: Willpower
-addappid(4241450) --Dlcname Stellaris: Scenario Pack 1
-addappid(4355700) --Dlcname Stellaris: Scenario Pack 2
+--Missing Dlcs
+--Dlcname Stellaris: Willpower
+--Dlcname Stellaris: Scenario Pack 1
+--Dlcname Stellaris: Scenario Pack 2
