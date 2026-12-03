@@ -3,9 +3,9 @@
 --Gamename Crimson Desert Enhanced
 addappid(3321460, 1, "dc014470e47064263f3003feb526a87cc64784292e2a608455d18fa70ec2c1e0") --Mainappid Crimson Desert Enhanced
 addappid(3321461, 1, "e2e570c84eb8b4cfe9c20268cd30b84f8c1c7c076691c92ae8c5ba7b510b8a95") --Main Windows Depot Crimson Desert Enhanced
-setManifestid(3321461, "8961156891558819149", 114982286096)
+setManifestid(3321461, "8949944866300052332", 114988638784)
 addappid(3321462, 1, "6eb3bfe7d16b9eb6441dba4f7d18b341fe83ab2f1e9385d042ce622f38a600cb") --Main Macos Depot Crimson Desert Enhanced
-setManifestid(3321462, "4217907616875784157", 114008728176)
+setManifestid(3321462, "241561291471687771", 114010702352)
 addappid(3321463, 1, "5c5b7a3590b231b68c3c0e9c33b4ced510f2281cc35ab7f552ab782931ce22b3") --Main Windows Language Depot Japanese Crimson Desert Enhanced
 setManifestid(3321463, "9208504998029668836", 2933603552)
 addappid(5555931, 1, "300fc8c8bb48102b4b6b93b9386075fdf894deedfc89d15b2a5af1a70920f198") --Main Windows Depot Crimson Desert Enhanced
