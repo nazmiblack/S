@@ -1,9 +1,9 @@
 -- Create By BlackGaming
 -- Original file: 2975950.lua
 --Gamename Solasta II
-addappid(2975950, 1, "352a4a8fc13d8fc71c6aa03adbe28ca71e12f00a1892d4ab228a391c725121a3") --Mainappid Solasta II
+addappid(2975950) --Mainappid Solasta II
 addappid(2975951, 1, "c8f970ccdd87f395644cdde56d98dedf5ecd0a8ccb0ed86a7ddc2746c7c50888") --Main Windows Depot Solasta II
-setManifestid(2975951, "3261285201418487521", 31894510176)
+setManifestid(2975951, "7035180328398779226", 31883534416)
 --Share Depots
 addappid(228989, 1, "ad69276eb476cf06c40312df7376d63deac0c838b9a2767005be8bb306ffb853") --Share Windows Depot Steamworks Common Redistributables
 setManifestid(228989, "5753583882400741046", 25108528)
