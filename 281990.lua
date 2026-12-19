@@ -3,13 +3,13 @@
 --Gamename Stellaris
 addappid(281990, 1, "9f3e7feb17a97b529e54c128210775b97eddc78321652f0a7dd42b1774fd18bf") --Mainappid Stellaris
 addappid(281991, 1, "f7e7dc0ebbd8af57b97ebdf6a1c60cab11601c659735dec52b75c2041c253bbd") --Main Windows Depot Stellaris
-setManifestid(281991, "7346868841298249361", 15303145312)
+setManifestid(281991, "369177761158327641", 15303170256)
 addappid(281992, 1, "e4875742b695f223ab3bfa079d2b2e33c6785bb1e31b88e82964f1391b63066a") --Main Windows Depot Stellaris
-setManifestid(281992, "5154428503492682566", 181146160)
+setManifestid(281992, "4802867264419367976", 221952800)
 addappid(281993, 1, "d91e08fd5eb94b1d5dfe65bc3ff860a28d2142856c6df540c8fcb04e5f358b57") --Main Macos Depot Stellaris
-setManifestid(281993, "655683458016329926", 382941840)
+setManifestid(281993, "639096065416736158", 470004032)
 addappid(281994, 1, "40a3fc66b54ac44ad3bc479bddd05655e7a3a444003e9d8792fa8309f7184093") --Main Linux Depot Stellaris
-setManifestid(281994, "4738634513864673866", 201241520)
+setManifestid(281994, "664487642436642968", 236531024)
 --Dlcname Stellaris: Symbols of Domination
 addappid(447680, 1, "01d10eee648eebfb7b14598ac27e9f2fe08c69218951c65666b6403f76ec4b68") --Dlcname Stellaris: Symbols of Domination
 setManifestid(447680, "3796462871416536945", 77872)
@@ -133,6 +133,9 @@ setManifestid(4241410, "8704462531518179024", 85952)
 --Dlcname Stellaris: Nomads
 addappid(4241420, 1, "b1316e4a62fec8210e7bb8a0848e599d99bda4e4f5eb50733958d53280b41d7f") --Dlcname Stellaris: Nomads
 setManifestid(4241420, "5251410910842664956", 110808240)
+--Dlcname Stellaris: Willpower
+addappid(4241440, 1, "203486c01feecdbc6ac6e534838673e64c314eae577196135902a9695cfa0420") --Dlcname Stellaris: Willpower
+setManifestid(4241440, "5805327820703546548", 85837936)
 --Share Depots
 addappid(228983, 1, "77c8e812cd79e67e2d376721253ebb07e06b3646f05671c6c9517b27be14734b") --Share Windows Depot Steamworks Common Redistributables
 setManifestid(228983, "8124929965194586177", 19214528)
@@ -146,12 +149,6 @@ addappid(229003, 1, "8e0ded6e1d9481eb286217322054ce7b0b8243daae770f31a30667752b1
 setManifestid(229003, "8740933542064151477", 42914928)
 addappid(229006, 1, "9bc3e05ce55153e5c315cb18024602ca15958a7be03adc5ffbe53b00a8524416") --Share Windows Depot Steamworks Common Redistributables
 setManifestid(229006, "1784011429307107530", 84953712)
-addappid(461071) --Dlcname AppID 461071
-addtoken(461071, "14499378624197210244")
-addappid(461073) --Dlcname AppID 461073
-addtoken(461073, "10913968139036982872")
-addappid(461461) --Dlcname AppID 461461
-addtoken(461461, "4737354047198272564")
 addappid(616190) --Dlcname Stellaris: Nova Edition Upgrade Pack
 addappid(616191) --Dlcname Stellaris: Galaxy Edition Upgrade Pack
 addappid(2729490) --Dlcname Stellaris: Expansion Subscription
@@ -159,6 +156,5 @@ addappid(2863190) --Dlcname Stellaris: Season 08 - Expansion Pass
 addappid(3417870) --Dlcname Stellaris: Season 09 - Expansion Pass
 addappid(4241400) --Dlcname Stellaris: Season 10
 --Missing Dlcs
---Dlcname Stellaris: Willpower
 --Dlcname Stellaris: Scenario Pack 1
 --Dlcname Stellaris: Scenario Pack 2
